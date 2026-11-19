@@ -16,7 +16,7 @@ Graphical examples of convolutions of two square pulses and two triangular pulse
 ## [Damped-driven oscillator](https://www.desmos.com/calculator/kmgdmcffyr?invertedColors)
 Resonance graphs for the classical damped-driven oscillator.
 
-## [Digamma and Euler-Mascheroni](https://www.desmos.com/calculator/njsditjpna?invertedColors)
+## [Digamma and Euler-Mascheroni](https://www.desmos.com/calculator/vvudbmm8i3?invertedColors)
 Plots of the [reciprocal gamma function](https://en.wikipedia.org/wiki/Reciprocal_gamma_function),
 [Digamma function](https://en.wikipedia.org/wiki/Digamma_function), and related functions,
 as well as calculating the Euler-Mascheroni constant from the Digamma function.
