@@ -58,7 +58,7 @@ Recursively defined Legendre Polynomials with graphs.
 ## [Maxwell-Boltzmann distribution](https://www.desmos.com/calculator/0bu98a8yoo?invertedColors)
 Interactive Maxwell-Boltzmann distribution of speeds for an ideal gas.
 
-## [Riemann Zeta Function (real line)](https://www.desmos.com/calculator/im6bxsem5h?invertedColors)
+## [Riemann Zeta Function (real line)](https://www.desmos.com/calculator/9502218c9b?invertedColors)
 Riemann Zeta function and Dirichlet Eta function plotted on the real line.
 
 ## [Riemann Zeta Function spirals](https://www.desmos.com/calculator/lawsg3gsur?invertedColors)
