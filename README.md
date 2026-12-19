@@ -67,7 +67,7 @@ Riemann Zeta function spirals for all $s$. When $\mathrm{Re}[s] > 1$ the spiral 
 ## [Riemann Zeta Function Critical Strip spiral](https://www.desmos.com/calculator/s7zr5u2nlh?invertedColors)
 Critical strip spiral plotted for the Riemann Zeta function. The spiral satisfies $\left(x(t), y(t) \right) = \left(\mathrm{Re}[\zeta(\frac{1}{2} + it)], \mathrm{Im}[\zeta(\frac{1}{2} + it)]\right)$
 
-## [Visualization of Taylor Series in the Complex Plane](https://www.desmos.com/calculator/tmgwtxiygy?invertedColors)
+## [Visualization of Taylor Series in the Complex Plane](https://www.desmos.com/calculator/3d0f522e33?invertedColors)
 A visualization of spirals produced by Taylor series in the complex plane. Functions with finite radius of convergence are provided to show what happens outside the radius of convergence, invoking analytic continuation.
 
 ## [Visualization of Risk in Statistics](https://www.desmos.com/calculator/batwru7rp3?invertedColors)
